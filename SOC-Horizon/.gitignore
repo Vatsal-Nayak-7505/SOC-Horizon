@@ -1,0 +1,13 @@
+.env
+.env.*
+*.json
+*.zip
+*.log
+*.pem
+*.key
+backups/
+private/
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db

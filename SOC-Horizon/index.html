@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SOC Horizon · Your Cybersecurity Career Intelligence Platform</title>
+  <link rel="icon" href="shield.svg">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="brand.css">
+  <script>
+    // Select the theme before the first frame is drawn.
+    document.documentElement.dataset.theme = localStorage.socTheme ||
+      (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  </script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <div class="brand">
+        <img src="shield.svg" alt="">
+        <div>SOC <span>Horizon</span></div>
+      </div>
+      <nav></nav>
+      <div class="user flex"></div>
+    </div>
+  </header>
+  <!-- render() fills main. The same dialog is reused for forms and comparisons. -->
+  <main></main>
+  <dialog></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
